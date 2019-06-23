@@ -13,7 +13,7 @@ There are 4 types of files :
 - `caracteristiques` which describes the caracteristics of the accidents (location, date ...)
 - `vehicules` which describes the vehicles damaged during the accident (for each vehicle individually)
 - `lieux` which describes the place in which the accident took place (type of road, width...)
-- `usagers` which describes the passengers or pedestrians that were hurt, the acitivity they were doing before the accident...
+- `usagers` which describes the passengers or pedestrians that were hurt, the activity they were doing before the accident...
 
 There are 9 attributes in the vehicles dataset (vehicle category, type of obstacle hurt...), 12 attributes for the passenger / user dataset (including age, sex, activity at the time of the accident...), 18 attributes for the location of the accident (road type, luminosity, road width...), and 16 attributes for the characteristics of the accident (date, time, GPS coordinates...). The 56 files represent 254 Mo overall.
 
@@ -51,7 +51,7 @@ Local police and communes are working together on sensitization of the youngster
 
 In this visualization, we created a Sankey diagram (flow chart) that shows the proportion of pedestrians, bike riders, motorcycles, and cars involved in a crash these last 13 years, distinguishes if they were wearing all security equipment, and finally shows the survival rate among each category. This graph clearly illustrates the fragility and the exposure of pedestrians and bike riders and contributes to the sensitization of these populations.
 
-*Design sketch* 🔢 
+*Design sketch* :
 
 We intended to support a filter on the type of roads (communal, departmental, national), and to observe the difference of survival rate of the different categories of road users depending on the speed on the road. This would illustrate how the speed of a car impacts the survival rate of the other road users.
 
